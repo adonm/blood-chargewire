@@ -13,7 +13,7 @@ Provides a complete, transport-agnostic, engine-agnostic Chargewire 1.0 protocol
 
 ## Installation
 
-Add `chargewire` to your Blood package (targets Blood `v0.0.19`):
+Add `chargewire` to your Blood package (targets Blood `v0.0.21`):
 
 ```sh
 blood pkg add --name chargewire --caps Clock,Random github:adonm/blood-chargewire@v0.1.0
